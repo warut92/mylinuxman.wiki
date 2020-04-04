@@ -1,1 +1,25 @@
 Welcome to the manual-linux-th wiki!
+# Welcome to the manual-linux-th wiki!
+
+## ยินดีต้อนรับเข้าสู่ **คู่มือการใช้ระบบปฏิบัติการ Linux ฉบับคนทั่วไป**
+
+เราจะรวบรวมสิ่งปัญหาที่ผู้ใช้ระบบปฏิบัติการตระกูล Linux ของคนทั่วไปที่หันมาใช้ระบบปฏิบัตการนี้ในการทำงานทั่วไป
+
+สารบัญ
+
+* การติดตั้งระบบปฏิบัติการ **[Xubuntu](https://xubuntu.org/)**
+  * การตั้งค่าแบบแบ่งพาร์ติชันเอง 
+  * โฟลเดอร์ในไดร์ฟไม่สามารถลบ เปลี่ยนชื่อ ย้าย > เนื่องมาจาก dual boot ปิด Windows ไม่สมบูรณ์
+
+
+* ติดตั้งโปรแกรม
+  * [VMware Workstation](https://en.wikipedia.org/wiki/VMware_Workstation) 
+    * ดาว์นโหลดไฟล์ `.bondle` ใช้ `chmod +x filename.bundle` ติดตั้งด้วย `sudo ./filename.bundle`
+
+* Terminal เบื้องต้น
+  * [chmod](https://poundxi.com/%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87-chmod-%E0%B8%9A%E0%B8%99-linux/)
+
+
+* การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
+
+
