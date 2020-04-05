@@ -1,7 +1,4 @@
-Welcome to the manual-linux-th wiki!
-# Welcome to the manual-linux-th wiki!
-
-## ยินดีต้อนรับเข้าสู่ **คู่มือการใช้ระบบปฏิบัติการ Linux ฉบับคนทั่วไป**
+# ยินดีต้อนรับเข้าสู่ **คู่มือการใช้ระบบปฏิบัติการลินุกซ์ฉบับคนทั่วไป**
 
 ![th-penguin](https://github.com/valso-eo/manual-linux-th/blob/master/pengpng.png)
 
@@ -9,7 +6,7 @@ Welcome to the manual-linux-th wiki!
 
 สารบัญ
 
-* การติดตั้งระบบปฏิบัติการ **[Xubuntu](https://xubuntu.org/)**
+* การติดตั้งระบบปฏิบัติการลินุกซ์แจกจ่าย **[Xubuntu](https://xubuntu.org/)**
   * การตั้งค่าแบบแบ่งพาร์ติชันเอง 
   * โฟลเดอร์ในไดร์ฟไม่สามารถลบ เปลี่ยนชื่อ ย้าย > เนื่องมาจาก dual boot ปิด Windows ไม่สมบูรณ์
 
@@ -18,6 +15,9 @@ Welcome to the manual-linux-th wiki!
   * [VMware Workstation](https://en.wikipedia.org/wiki/VMware_Workstation) โปรแกรมจำลองเครื่องเสมือนจริง
     * ดาว์นโหลดไฟล์ `.bondle` จากเว็บไซต์ [vmware](https://www.vmware.com/asean/products/workstation-player/workstation-player-evaluation.html) เปิด terminal `sudo apt-get update` และ `sudo apt install gcc build-essential` ไปที่ไฟล์ที่ดาว์โหลด `chmod +x filename.bundle` ติดตั้งด้วย `sudo ./filename.bundle`
   * 
+![th-penguin](https://github.com/valso-eo/manual-linux-th/blob/master/pengpngter.png)
+* เทอร์มินอลเบื้องต้น
+  * [chmod](https://poundxi.com/%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87-chmod-%E0%B8%9A%E0%B8%99-linux/)
 
 * การลบโปรแกรมด้วยเทอร์มินอล
   * ดูรายชื่อโปรแกรมที่ติดตั้งแล้ว `dpkg --list`
@@ -25,11 +25,11 @@ Welcome to the manual-linux-th wiki!
   * ลบโปรแกรมแล้วที่ไม่ได้ใช้แล้ว (เพกเกจเกี่ยวเนื่อง) `sudo apt-get autoremove`
 
 
-* เทอร์มินอลเบื้องต้น
-  * [chmod](https://poundxi.com/%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87-chmod-%E0%B8%9A%E0%B8%99-linux/)
+
 
 
 * การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
+   --
 
 * โปรแกรมติดตั้งการบูตผ่านยูเอสบีแฟลชไดรฟ์
   * [Rufus](https://rufus.ie/) (สำหรับวินโดวส์)
