@@ -3,6 +3,8 @@ Welcome to the manual-linux-th wiki!
 
 ## ยินดีต้อนรับเข้าสู่ **คู่มือการใช้ระบบปฏิบัติการ Linux ฉบับคนทั่วไป**
 
+![th-penguin](https://github.com/valso-eo/manual-linux-th/blob/master/pengpng.png)
+
 เราจะรวบรวมสิ่งปัญหาที่ผู้ใช้ระบบปฏิบัติการตระกูล Linux ของคนทั่วไปที่หันมาใช้ระบบปฏิบัตการนี้ในการทำงานทั่วไป
 
 สารบัญ
