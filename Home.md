@@ -29,7 +29,40 @@
 
 
 * การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
-   --
+
+   **ฟอนต์ภาษาไทย**
+   ติดตั้งที่ `~/urs/share/fonts/`
+
+   **แป้นพิมพ์ภาษาไทย**
+1. ค้นหา Mouse/Keyboard Wizard ที่ Findnrun
+
+![pic1](1.jpg)
+
+2. เลือก Advanced Configuration
+
+![](2.jpg)
+
+3. ปรากฏ XKB Configyration Manger ในกรอบ Main เลือก Layouts
+
+![](3.jpg)
+
+4. เลือก และเลือกภาษาไทย
+
+![](4.jpg)
+
+![](5.jpg)
+
+  **การสลับภาษา**
+1. ไปที่ XKB Confuguration Manger ในช่อง Option เลือก Group Shift/Lock behavior
+
+![](6.jpg)
+
+2. ปรากฏ Configuration Group Xkb Opion, เลือก grp:ctrl_shift_toglle Ctrl+Shift และ OK
+
+![](7.jpg)
+
+ตอนนี้เราสามารถสลับภาษาได้ได้การกด Ctrl+Shift พร้อมกัน
+Rimarko: Mi ankoraux ne povas trovi la manieron por aperigi la lingvo-rimarkilon ekzemple per flago aux mallongigo de la lingvo.
 
 * โปรแกรมติดตั้งการบูตผ่านยูเอสบีแฟลชไดรฟ์
   * [Rufus](https://rufus.ie/) (สำหรับวินโดวส์)
