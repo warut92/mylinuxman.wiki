@@ -6,6 +6,9 @@
 
 สารบัญ
 
+
+# ลินุกซ์แจกจ่ายจาก Ubuntu
+![](https://upload.wikimedia.org/wikipedia/commons/3/3a/Xubuntu_Icon.png)
 * การติดตั้งระบบปฏิบัติการลินุกซ์แจกจ่าย **[Xubuntu](https://xubuntu.org/)**
   * การตั้งค่าแบบแบ่งพาร์ติชันเอง 
   * โฟลเดอร์ในไดร์ฟไม่สามารถลบ เปลี่ยนชื่อ ย้าย > เนื่องมาจาก dual boot ปิด Windows ไม่สมบูรณ์
@@ -26,9 +29,9 @@
 
 
 
+![](https://jonpatterns.github.io/linuxfiles/puppy/img/puplogo120.png)
 
-
-* การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
+# การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
 
    **ฟอนต์ภาษาไทย**
    ติดตั้งที่ `~/urs/share/fonts/`
@@ -36,35 +39,35 @@
    **แป้นพิมพ์ภาษาไทย**
 1. ค้นหา Mouse/Keyboard Wizard ที่ Findnrun
 
-![pic1](1.jpg)
+![](https://github.com/valso-eo/manual-linux-th/blob/master/1.jpg)
 
 2. เลือก Advanced Configuration
 
-![](2.jpg)
+![](https://github.com/valso-eo/manual-linux-th/blob/master/2.jpg)
 
 3. ปรากฏ XKB Configyration Manger ในกรอบ Main เลือก Layouts
 
-![](3.jpg)
+![](https://github.com/valso-eo/manual-linux-th/blob/master/3.jpg)
 
 4. เลือก และเลือกภาษาไทย
 
-![](4.jpg)
+![](https://github.com/valso-eo/manual-linux-th/blob/master/4.jpg)
 
-![](5.jpg)
+![](https://github.com/valso-eo/manual-linux-th/blob/master/5.jpg)
 
   **การสลับภาษา**
 1. ไปที่ XKB Confuguration Manger ในช่อง Option เลือก Group Shift/Lock behavior
 
-![](6.jpg)
+![](https://github.com/valso-eo/manual-linux-th/blob/master/7.jpg)
 
 2. ปรากฏ Configuration Group Xkb Opion, เลือก grp:ctrl_shift_toglle Ctrl+Shift และ OK
 
-![](7.jpg)
+
 
 ตอนนี้เราสามารถสลับภาษาได้ได้การกด Ctrl+Shift พร้อมกัน
 Rimarko: Mi ankoraux ne povas trovi la manieron por aperigi la lingvo-rimarkilon ekzemple per flago aux mallongigo de la lingvo.
 
-* โปรแกรมติดตั้งการบูตผ่านยูเอสบีแฟลชไดรฟ์
+#  โปรแกรมติดตั้งการบูตผ่านยูเอสบีแฟลชไดรฟ์
   * [Rufus](https://rufus.ie/) (สำหรับวินโดวส์)
   * [UNetbootin](http://unetbootin.github.io/linux_download.html)  (สำหรับลินุกซ์และวินโดวส์)
 
