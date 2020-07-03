@@ -79,3 +79,6 @@ Rimarko: Mi ankoraux ne povas trovi la manieron por aperigi la lingvo-rimarkilon
 
 
 ***
+#  โปรแกรมกู้ไฟล์ต่าง ๆ
+   [TestDisk](https://www.cgsecurity.org/wiki/)
+   [การติดตั้งและวิธีการใช้ (ภาษาอังกฤษ)](https://www.tecmint.com/install-testdisk-data-recovery-tool-in-linux/)
