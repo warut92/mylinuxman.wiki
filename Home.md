@@ -22,6 +22,7 @@
     * ดาว์นโหลดไฟล์ `.bondle` จากเว็บไซต์ [vmware](https://www.vmware.com/asean/products/workstation-player/workstation-player-evaluation.html) เปิด terminal `sudo apt-get update` และ `sudo apt install gcc build-essential` ไปที่ไฟล์ที่ดาว์โหลด `chmod +x filename.bundle` ติดตั้งด้วย `sudo ./filename.bundle`
 
   * แตกไฟล์ `.rar` โปรแกรม [unrar](https://linuxhint.com/extract_rar_files_ubuntu/)
+  * ติตตั้ง wine ด้วย termianl `$ sudo apt install wine64` _ใช้ติดตั้ง LINE ได้ผล_
  
 ![th-penguin](https://github.com/valso-eo/manual-linux-th/blob/master/pengpngter.png)
 * เทอร์มินอลเบื้องต้น
