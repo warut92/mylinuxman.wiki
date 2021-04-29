@@ -23,7 +23,6 @@
   * _ติตตั้ง wine ด้วย termianl `$ sudo apt install wine64` _ใช้ติดตั้ง LINE ได้ผล__
   * ติดตั้ง gnome-disk-utility `sudo apt-get update -y` และ `sudo apt-get install -y gnome-disk-utility`
  
-![th-penguin](https://github.com/valso-eo/manual-linux-th/blob/master/pengpngter.png)
 * เทอร์มินอลเบื้องต้น
   * [chmod](https://poundxi.com/%E0%B8%AD%E0%B8%98%E0%B8%B4%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87-chmod-%E0%B8%9A%E0%B8%99-linux/)
 
