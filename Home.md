@@ -8,6 +8,10 @@
 # ลินุกซ์แจกจ่ายจาก Ubuntu
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3a/Xubuntu_Icon.png)
 * การติดตั้งระบบปฏิบัติการลินุกซ์แจกจ่าย **[Xubuntu](https://xubuntu.org/)**
+  * การติดตั้ง Linux ที่สามารถบูตได้ทางแฟรชไดรฟ์ผ่านทาง Terminal
+    * `df` หาที่อยู่ของแฟรชไดรฟ์
+    * ยกเลิกการเชื่อมต่อของแฟรชไดรฟ์ `sudo umount /ที่/อยู่`
+    * ติดตั้งผ่านคำสั่ง `sudo dd bs=4M if=/ที่อยู่/ของ/ไฟล์ISO of=/ที่อยู่ของ/แฟรชไดรฟ์ status=progress oflag=sync` เสร็จ! [ที่มา](https://vitux.com/how-to-create-a-bootable-usb-stick-from-the-ubuntu-terminal/)
   * การตั้งค่าแบบแบ่งพาร์ติชันเอง 
   * โฟลเดอร์ในไดร์ฟไม่สามารถลบ เปลี่ยนชื่อ ย้าย > เนื่องมาจาก dual boot ปิด Windows ไม่สมบูรณ์
 
