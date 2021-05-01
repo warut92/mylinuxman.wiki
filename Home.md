@@ -6,7 +6,7 @@
 
 
 # ลินุกซ์แจกจ่ายจาก Ubuntu
-![](https://upload.wikimedia.org/wikipedia/commons/3/3a/Xubuntu_Icon.png)
+
 * การติดตั้งระบบปฏิบัติการลินุกซ์แจกจ่าย **[Xubuntu](https://xubuntu.org/)**
   * การติดตั้ง Linux ที่สามารถบูตได้ทางแฟรชไดรฟ์ผ่านทาง Terminal
     * `df` หาที่อยู่ของแฟรชไดรฟ์
@@ -36,9 +36,6 @@
   * ตัวอย่างเช่นลบโปรแกรม Gimp `sudo apt-get --purge remove gimp` (`--purge` = ลบไฟล์คอนฟิกูเรชันทั้งหมด)  `sudo apt-get remove gimp` (ไม่ลบไฟล์คอนฟิกูเรชัน)
   * ลบโปรแกรมแล้วที่ไม่ได้ใช้แล้ว (เพกเกจเกี่ยวเนื่อง) `sudo apt-get autoremove`
 
-
-
-![](https://jonpatterns.github.io/linuxfiles/puppy/img/puplogo120.png)
 
 # การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
 
