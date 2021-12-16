@@ -36,6 +36,7 @@
   * ตัวอย่างเช่นลบโปรแกรม Gimp `sudo apt-get --purge remove gimp` (`--purge` = ลบไฟล์คอนฟิกูเรชันทั้งหมด)  `sudo apt-get remove gimp` (ไม่ลบไฟล์คอนฟิกูเรชัน)
   * ลบโปรแกรมแล้วที่ไม่ได้ใช้แล้ว (เพกเกจเกี่ยวเนื่อง) `sudo apt-get autoremove`
 
+* `cd /etc`  `sudo nano resolv.conf` 
 
 # การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
 
