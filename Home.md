@@ -38,10 +38,12 @@
 
 * `cd /etc`  `sudo nano resolv.conf` 
 
+* [screenkey](https://www.thregr.org/~wavexx/software/screenkey/)
+![](https://www.thregr.org/~wavexx/software/screenkey/screenkey.gif)
 
 # [DWM](https://dwm.suckless.org/)
   * dwm status bar แบบง่าย [dwm-bar](https://github.com/joestandring/dwm-bar)
-  * การตั้งค่า 2 หน้าจอใช้ `randr` จัดการแบบ giu 
+  * การตั้งค่า 2 หน้าจอใช้ `randr` จัดการแบบ 
      - หรือผ่านทาง termianl `xrandr`
 
 # การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
