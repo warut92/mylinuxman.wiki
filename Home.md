@@ -38,6 +38,12 @@
 
 * `cd /etc`  `sudo nano resolv.conf` 
 
+
+# [DWM](https://dwm.suckless.org/)
+  * dwm status bar แบบง่าย [dwm-bar](https://github.com/joestandring/dwm-bar)
+  * การตั้งค่า 2 หน้าจอใช้ `randr` จัดการแบบ giu 
+     - หรือผ่านทาง termianl `xrandr`
+
 # การติดตั้งระบบปฏิบัติการ **[Puppy Linux](http://puppylinux.com/)**
 
    **ฟอนต์ภาษาไทย**
@@ -69,15 +75,12 @@
 
 2. ปรากฏ Configuration Group Xkb Opion, เลือก grp:ctrl_shift_toglle Ctrl+Shift และ OK
 
-
-
 ตอนนี้เราสามารถสลับภาษาได้ได้การกด Ctrl+Shift พร้อมกัน
 Rimarko: Mi ankoraux ne povas trovi la manieron por aperigi la lingvo-rimarkilon ekzemple per flago aux mallongigo de la lingvo.
 
 #  โปรแกรมติดตั้งการบูตผ่านยูเอสบีแฟลชไดรฟ์
   * [Rufus](https://rufus.ie/) (สำหรับวินโดวส์)
   * [UNetbootin](http://unetbootin.github.io/linux_download.html)  (สำหรับลินุกซ์และวินโดวส์)
-
 
 ***
 #  โปรแกรมกู้ไฟล์ต่าง ๆ
